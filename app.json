@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Syra",
+    "slug": "syra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "syra",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#18191B",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#18191B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sycord.syra",
+      "userInterfaceStyle": "dark",
+      "infoPlist": {
+        "UIViewControllerBasedStatusBarAppearance": false,
+        "NSPhotoLibraryUsageDescription": "Syra needs photo access so you can attach screenshots and design references to a chat message."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Syra needs photo access so you can attach screenshots and design references to a chat message."
+        }
+      ]
+    ],
+    "extra": {
+      "syraBaseUrl": "https://sycord.com"
+    }
+  }
+}
